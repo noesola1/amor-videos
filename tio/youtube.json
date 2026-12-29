@@ -106,5 +106,59 @@
   "category_id": "20",
   "status": "ready",
   "video_id": ""
+ },
+ {
+  "publish_at": "2026-12-31T11:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p10-20-cajas.mp4",
+  "title": "20 cajas en un cuarto... y dije que todas eran mías 🤥📦 #shorts",
+  "description": "¿Cuántas cajas llevas tú en una partida? Di la verdad 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #cajas #humorgaming #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "squad"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready",
+  "video_id": ""
+ },
+ {
+  "publish_at": "2026-12-31T16:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p11-cuatro-contra-una-caja.mp4",
+  "title": "4 locos le vaciaron 400 balas a UNA CAJA 😂📦 #shorts",
+  "description": "¿Quién de tu escuadra haría esto? 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #escuadra #pubgfunny #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "squad"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready",
+  "video_id": ""
+ },
+ {
+  "publish_at": "2026-12-31T20:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p12-me-tumbaron-19.mp4",
+  "title": "Me tumbaron 19 VECES en un día 🤕😂 y mira cómo terminó #shorts",
+  "description": "¿Cuál caída te dio más risa? 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #fails #gamerlatino #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "squad"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready",
+  "video_id": ""
  }
 ]
