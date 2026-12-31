@@ -160,5 +160,62 @@
   "category_id": "20",
   "status": "scheduled",
   "video_id": "sUF1dvThAsU"
+ },
+ {
+  "publish_at": "2027-01-01T08:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p13-delivery-de-pollo.mp4",
+  "title": "Delivery de POLLO a las 8 de la mañana 🍗🏃 #shorts",
+  "description": "¿Alitas o pierna? 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #humor #gamerlatino #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "pollo",
+   "chicken dinner"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready",
+  "video_id": ""
+ },
+ {
+  "publish_at": "2027-01-01T12:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p14-gano-el-zacate.mp4",
+  "title": "Este ZACATE nos ganó la partida 🌿😂 #shorts",
+  "description": "¿A quién le ha ganado un zacate? 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #humor #gamerlatino #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "ghillie",
+   "zacate"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready",
+  "video_id": ""
+ },
+ {
+  "publish_at": "2027-01-01T18:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p15-quien-es-enrique.mp4",
+  "title": "Iba 7 a 0... hasta que llegó ENRIQUE 😭 #shorts",
+  "description": "¿Quién es tu Enrique? Todos tenemos uno 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #humor #gamerlatino #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "fails",
+   "momentos graciosos"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready",
+  "video_id": ""
  }
 ]
