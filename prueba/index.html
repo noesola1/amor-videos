@@ -1,0 +1,14 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Enlace</title>
+<style>html,body{margin:0;background:transparent}</style>
+<script>
+// Espera a que Tío Bayunco esté encendido en esta computadora y entonces lo abre.
+const U='http://localhost:8377/',va=()=>location.replace(U);let fin=0;
+async function mira(){
+  try{await fetch(U+'lee',{mode:'no-cors',cache:'no-store',targetAddressSpace:'loopback'});fin=1;va();return}catch(e){}
+  if(!fin)setTimeout(mira,2000);
+}
+(async()=>{
+  for(const n of['loopback-network','local-network-access','local-network'])try{const s=(await navigator.permissions.query({name:n})).state;console.log(n,s);if(s!=='granted'){va();return}}catch(e){}
+  mira();
+})();
+</script>
