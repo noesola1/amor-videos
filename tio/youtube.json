@@ -217,5 +217,61 @@
   "category_id": "20",
   "status": "scheduled",
   "video_id": "rx5JiE3_do4"
+ },
+ {
+  "publish_at": "2027-01-02T08:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p16-la-persecucion.mp4",
+  "title": "¡NO CORRÁS, solo quiero hablar! 🏃‍♂️😂 #shorts",
+  "description": "¿Vos correrías o pelearías? 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #humor #gamerlatino #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "persecucion"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready",
+  "video_id": ""
+ },
+ {
+  "publish_at": "2027-01-02T12:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p17-de-acero.mp4",
+  "title": "¿Este es de ACERO? 🔔😂 #shorts",
+  "description": "¿A vos te ha tocado uno de acero? 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #humor #gamerlatino #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "fails",
+   "de acero"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready",
+  "video_id": ""
+ },
+ {
+  "publish_at": "2027-01-02T18:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p18-no-estaba-listo.mp4",
+  "title": "¡Esperate, NO ESTABA LISTO! 😭🐉 #shorts",
+  "description": "Etiquetá al compa que siempre te levanta 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #humor #gamerlatino #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "squad",
+   "compa"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready",
+  "video_id": ""
  }
 ]
