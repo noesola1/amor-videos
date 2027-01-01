@@ -273,5 +273,65 @@
   "category_id": "20",
   "status": "scheduled",
   "video_id": "uvDOx8kZaP0"
+ },
+ {
+  "publish_at": "2027-01-03T08:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p19-no-era-un-coco.mp4",
+  "title": "¿Eso que cayó es un COCO? 🥥💣😂 #shorts",
+  "description": "¿Vos creíste que era coco? 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #humor #gamerlatino #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "momentos graciosos",
+   "granada",
+   "fails"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready",
+  "video_id": ""
+ },
+ {
+  "publish_at": "2027-01-03T12:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p20-fiesta-en-el-techo.mp4",
+  "title": "¿Quién los invitó a MI TECHO? 🏠🐴😂 #shorts",
+  "description": "¿Y a vos, qué te trajo Santa? 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #humor #gamerlatino #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "momentos graciosos",
+   "techo",
+   "caballo"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready",
+  "video_id": ""
+ },
+ {
+  "publish_at": "2027-01-03T18:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p21-otra-vez-este-senor.mp4",
+  "title": "¿OTRA VEZ este señor? ⛄😭😂 #shorts",
+  "description": "¿Quién no te suelta a vos? 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #humor #gamerlatino #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "momentos graciosos",
+   "revancha",
+   "fails"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready",
+  "video_id": ""
  }
 ]
