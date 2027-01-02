@@ -333,5 +333,62 @@
   "category_id": "20",
   "status": "scheduled",
   "video_id": "w2riEp6mmjM"
+ },
+ {
+  "publish_at": "2027-01-04T08:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p22-tumbe-a-13-d.mp4",
+  "title": "Tumbé a 13... ¡y uno desde el AVIÓN! ✈️😂 #shorts",
+  "description": "¿Cuántos llevás vos? 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #humor #gamerlatino #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "momentos graciosos",
+   "13 kills",
+   "avion"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready"
+ },
+ {
+  "publish_at": "2027-01-04T12:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p23-es-un-pajaro-d.mp4",
+  "title": "¿Es un pájaro? ¡ES EL TÍO CHERO! 🐔😂 #shorts",
+  "description": "¿Vos ya cenaste? 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #humor #gamerlatino #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "momentos graciosos",
+   "winner winner",
+   "pollo"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready"
+ },
+ {
+  "publish_at": "2027-01-04T18:00:00-08:00",
+  "channel_must_contain": "Chero",
+  "file": "tio/p24-cai-al-agua-d.mp4",
+  "title": "Volví a la vida... ¡y CAÍ AL AGUA! 🌊😂 #shorts",
+  "description": "¿Vos sabés nadar? 👇\n\nSígueme en vivo en TikTok: @tio.games96\n\n#pubgmobile #humor #gamerlatino #tiochero",
+  "tags": [
+   "pubg mobile",
+   "tio chero",
+   "humor",
+   "gamer latino",
+   "momentos graciosos",
+   "agua",
+   "fails"
+  ],
+  "made_for_kids": false,
+  "category_id": "20",
+  "status": "ready"
  }
 ]
