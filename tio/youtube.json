@@ -291,8 +291,8 @@
   ],
   "made_for_kids": false,
   "category_id": "20",
-  "status": "ready",
-  "video_id": ""
+  "status": "scheduled",
+  "video_id": "d1JHCKzwA1s"
  },
  {
   "publish_at": "2027-01-03T12:00:00-08:00",
@@ -311,8 +311,8 @@
   ],
   "made_for_kids": false,
   "category_id": "20",
-  "status": "ready",
-  "video_id": ""
+  "status": "scheduled",
+  "video_id": "QL_x1HEOLqM"
  },
  {
   "publish_at": "2027-01-03T18:00:00-08:00",
@@ -331,7 +331,7 @@
   ],
   "made_for_kids": false,
   "category_id": "20",
-  "status": "ready",
-  "video_id": ""
+  "status": "scheduled",
+  "video_id": "w2riEp6mmjM"
  }
 ]
